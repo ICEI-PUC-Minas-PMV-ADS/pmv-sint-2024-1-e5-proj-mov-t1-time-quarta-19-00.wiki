@@ -1,7 +1,6 @@
-# Bem vindo à Wiki do projeto de aplicação mobile 
-# Hub da Solidariedade
+# Bem vindo à Wiki do projeto Hub da Solidariedade
 
-Essa é uma plataforma online que facilita a integração e a colaboração entre instituições públicas, como ILPIs, Asilos e ONGs, e a comunidade em geral.
+Essa é uma plataforma mobile que facilita a integração e a colaboração entre instituições públicas, como ILPIs, Asilos e ONGs, e a comunidade em geral.
 Promove a transparência, o voluntariado e o engajamento cívico por meio de sua plataforma.
 
 ## Autores:
