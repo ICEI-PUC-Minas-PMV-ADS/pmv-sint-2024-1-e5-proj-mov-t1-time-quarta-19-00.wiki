@@ -1,9 +1,7 @@
 # Bem vindo à Wiki do projeto de aplicação mobile Hub da Solidariedade
 
-## Objetivo:
-
-Criar uma plataforma online que facilite a integração e a colaboração entre instituições públicas, como ILPIs, Asilos e ONGs, e a comunidade em geral.
-Promover a transparência, o voluntariado e o engajamento cívico por meio da plataforma.
+Essa é uma plataforma online que facilita a integração e a colaboração entre instituições públicas, como ILPIs, Asilos e ONGs, e a comunidade em geral.
+Promove a transparência, o voluntariado e o engajamento cívico por meio de sua plataforma.
 
 ## Autores:
 - César Augusto Da Silva
